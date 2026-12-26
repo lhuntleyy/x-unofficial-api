@@ -1,0 +1,43 @@
+{
+  "name": "x-unofficial-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone self-contained unofficial X/Twitter TypeScript SDK and HTTP REST API server (79 GraphQL ops + v1.1/v2 REST + Media Upload + Auth/Onboarding + Account/2FA + Guest read).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lhuntleyy/x-unofficial-api.git"
+  },
+  "homepage": "https://github.com/lhuntleyy/x-unofficial-api#readme",
+  "bugs": {
+    "url": "https://github.com/lhuntleyy/x-unofficial-api/issues"
+  },
+  "keywords": [
+    "x",
+    "twitter",
+    "unofficial-api",
+    "graphql",
+    "typescript",
+    "bun",
+    "rest-api",
+    "openapi",
+    "totp",
+    "x-client-transaction-id"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server/app.ts",
+    "./transaction": "./src/core/transaction.ts"
+  },
+  "scripts": {
+    "serve": "bun run src/server/index.ts",
+    "dev": "bun --watch src/server/index.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
